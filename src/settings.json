@@ -1,0 +1,14 @@
+{
+  "recipient":"Suhana",
+  "nickname":"Janu",
+  "signature":"Always yours ♥",
+  "sender":"",
+  "letter":"I tried to pick just one favorite picture of you. The little pink flower almost won. Then I saw the one with the hearts. So I did the only sensible thing and kept all four.\n\nI love that whenever something funny happens, I reach for my phone before I’ve even stopped laughing. I want to tell you first.\n\nIn 2027, I want more long walks, more silly photos together, and a few extra minutes with you every time we say goodbye.\n\nHappy New Year, Suhana. I love you.",
+  "wish":"Janu, I’d pick you all over again.",
+  "photos":[
+    {"file":"flower.png","caption":"My favorite smile","alt":"Suhana wearing a red jacket with a pink flower in her hair","focus":[50,25]},
+    {"file":"hearts.png","caption":"All my hearts","alt":"Suhana in a pale pink shirt with little pink hearts above her head","focus":[50,32]},
+    {"file":"sunshine.png","caption":"My sunshine","alt":"Suhana with her eyes closed in the sunlight among the trees","turn":-90,"focus":[50,57]},
+    {"file":"eyes.png","caption":"Those eyes, Janu","alt":"A black and white close-up of Suhana’s eyes","turn":-90,"wide":true}
+  ]
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 398" aria-hidden="true">
+  <defs>
+    <linearGradient id="plastic" x2=".6" y2="1">
+      <stop stop-color="#a0252b"/><stop offset=".045" stop-color="#ee5b55"/><stop offset=".36" stop-color="#da3c3e"/><stop offset=".77" stop-color="#c62830"/><stop offset="1" stop-color="#9c1827"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#ff9c84"/><stop offset=".45" stop-color="#e55353"/><stop offset="1" stop-color="#841b28"/>
+    </linearGradient>
+    <linearGradient id="label" x2=".35" y2="1">
+      <stop stop-color="#fffbeb"/><stop offset="1" stop-color="#f7e4be"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2=".45">
+      <stop stop-color="#ffedd8" stop-opacity=".29"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".53" stop-color="#fff" stop-opacity=".13"/><stop offset=".56" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity=".18"/>
+    </linearGradient>
+    <radialGradient id="aluminium" cx=".3" cy=".3" r=".82">
+      <stop stop-color="#fff"/><stop offset=".65" stop-color="#c4b7a7"/><stop offset=".76" stop-color="#91806e"/><stop offset=".86" stop-color="#f4e5c7"/><stop offset="1" stop-color="#83786a"/>
+    </radialGradient>
+    <pattern id="grooves" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#72111f" stroke-opacity=".44" stroke-width="2"/><path d="M0 1.7H4" stroke="#ff9890" stroke-opacity=".6"/></pattern>
+    <pattern id="marks" width="11" height="12" patternUnits="userSpaceOnUse"><path d="M4 0v8" stroke="#edd2b1" stroke-width="2.3"/></pattern>
+    <g id="screw">
+      <circle r="12" cy="1" fill="#ff9593"/>
+      <circle r="11.6" fill="#680e17"/>
+      <circle r="9" fill="url(#aluminium)" stroke="#471c1e"/>
+      <path d="M-5 0H5M0-5V5" stroke="#4e3732" stroke-width="3" transform="rotate(27)"/>
+    </g>
+    <clipPath id="cut"><rect x="44" y="35" width="532" height="248" rx="26"/></clipPath>
+    <clipPath id="window"><rect x="137" y="128" width="346" height="98" rx="49"/></clipPath>
+    <g id="teeth">
+      <path d="M-4-31h8v9h-8zM-4 31h8v-9h-8z" fill="#ffedcb"/>
+    </g>
+    <g id="wheel">
+      <circle r="39" fill="#171615" stroke="#70675a" stroke-width="2"/>
+      <circle r="35" fill="#ffedcb" stroke="#2e211b" stroke-width="2.8"/>
+      <circle r="29" fill="#29221e" stroke="#d0b992" stroke-width="2"/>
+      <g class="spindle">
+        <use href="#teeth"/><use href="#teeth" transform="rotate(60)"/><use href="#teeth" transform="rotate(120)"/>
+      </g>
+    </g>
+    <g id="roller">
+      <circle r="16" fill="#6c1823" stroke="#ed6564" stroke-width="2.6"/>
+      <circle cy="1" r="11" fill="#322321" stroke="#961b23" stroke-width="2"/>
+      <path d="M-10 4Q0 16 10 4" stroke="#69403a" stroke-width="2" fill="none"/>
+    </g>
+  </defs>
+  <rect x="3" y="8" rx="28" width="614" height="386" fill="#73121d" stroke="#5c1921" stroke-width="2"/>
+  <rect x="3" y="3" rx="27" width="614" height="386" fill="url(#edge)" stroke="#971722" stroke-width="2"/>
+  <rect x="8" y="8" width="604" height="375" rx="24" fill="url(#plastic)" stroke="#ff9881" stroke-width="2"/>
+  <rect x="15" y="16" width="590" height="359" rx="17" fill="url(#grooves)" stroke="#9a242a" stroke-width="2"/>
+  <rect x="32" y="25" width="556" height="269" rx="34" fill="url(#plastic)" stroke="#ff8479" stroke-width="2"/>
+  <rect x="41" y="32" width="538" height="254" rx="29" fill="#942020" stroke="#761f1d" stroke-width="1.8"/>
+  <g clip-path="url(#cut)">
+    <rect x="44" y="35" width="532" height="248" fill="url(#label)"/>
+    <path d="M44 133H576" stroke="#f5b558" stroke-width="28"/>
+    <path d="M44 160H576" stroke="#f4774b" stroke-width="27"/>
+    <path d="M44 187H576" stroke="#da4143" stroke-width="28"/>
+    <path d="M44 215H576" stroke="#9e2636" stroke-width="28"/>
+    <path d="M120 102H495M120 77H495" stroke="#b18b6e" stroke-width="1.2" opacity=".73"/>
+    <rect x="65" y="55" width="40" height="44" rx="4" fill="#362d2b"/>
+    <g font-weight="bold" font-family="Arial, sans-serif">
+      <text x="85" y="88" font-size="30" fill="#fff1d5" text-anchor="middle">A</text>
+      <text x="72" y="263" font-size="16" fill="#523c2b" letter-spacing="1">STEREO</text>
+      <text x="549" y="266" text-anchor="end" font-size="26" fill="#423323" letter-spacing="-1">2027</text>
+    </g>
+    <text x="305" y="94" transform="rotate(-2 305 76)" text-anchor="middle" fill="#332528" font-family="Caveat, cursive" font-size="56">Our Mixtape</text>
+    <use href="#heart" x="502" y="53" width="53" height="51" color="#c32b3a" transform="rotate(10 530 78)"/>
+    <g fill="#573424"><path d="M282 255h-87v-2h87zm54 0h87v-2h-87zM300 247l18 7-18 7zM322 247h2v14h-2z"/></g>
+    <rect x="121" y="113" width="378" height="127" rx="63" fill="#f9eac7" stroke="#f4e3bb" stroke-width="3"/>
+    <rect x="128" y="118" width="364" height="117" rx="59" fill="#362522" stroke="#201614" stroke-width="2"/>
+    <g clip-path="url(#window)">
+      <rect x="137" y="128" width="346" height="98" fill="#87212b"/>
+      <circle cx="191" cy="177" r="105" stroke="#10110f" stroke-width="3" fill="#271f1b"/>
+      <circle cx="429" cy="177" r="87" stroke="#10110f" stroke-width="3" fill="#271f1b"/>
+      <path d="M279 126H339L316 230H256Z" fill="#fff" opacity=".08"/>
+      <rect x="137" y="128" width="346" height="98" fill="url(#glass)"/>
+      <rect x="247" y="147" width="130" height="10" fill="url(#marks)"/>
+      <path d="M257 146v14m53-14v14m55-14v14" stroke="#ffedd0" stroke-width="2"/>
+      <path d="M263 196H357" stroke="#f5e3be" opacity=".7" stroke-width="1.5"/>
+      <use href="#wheel" transform="translate(191 177)"/>
+      <use href="#wheel" transform="translate(429 177) rotate(22)"/>
+    </g>
+  </g>
+  <path d="M89 388L111 318Q114 307 126 307H494Q506 307 509 318L531 388Z" fill="url(#plastic)" stroke="#781023" stroke-width="3"/>
+  <path d="M94 386L116 319Q118 312 127 312H493Q502 312 504 319L526 386" stroke="#ff8372" stroke-width="2.4" fill="none"/>
+  <path d="M109 381L128 321H492L511 381Z" fill="#861627" opacity=".3"/>
+  <use href="#roller" x="166" y="357"/><use href="#roller" x="454" y="357"/>
+  <g fill="#2a201f" stroke="#f6766a" stroke-width="2">
+    <rect x="208" y="348" width="16" height="18" rx="4"/><rect x="396" y="348" width="16" height="18" rx="4"/>
+  </g>
+  <use href="#screw" x="27" y="27"/><use href="#screw" x="593" y="27"/>
+  <use href="#screw" x="27" y="361"/><use href="#screw" x="593" y="361"/>
+  <use href="#screw" x="310" y="330"/>
+</svg>

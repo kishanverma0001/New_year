@@ -1,0 +1,58 @@
+<!doctype html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make it yours • New Year</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main>
+  <header>
+    <small>NEW YEAR’S EVE &nbsp; ♥ &nbsp; 2027</small>
+    <h1>A gift for <em id="heading"></em></h1>
+    <p>Your pictures and words stay in this browser. Download the finished gift before closing this page.</p>
+  </header>
+  <form id="editor">
+    <fieldset>
+      <legend>Four favorites</legend>
+      <p>Tap a photo to replace it or edit its caption below. The first goes on the letter and the second on the certificate.</p>
+      <div id="prints"></div>
+      <p id="photoStatus" role="status"></p>
+      <div class="identity">
+        <label>Her name<input name="recipient" required maxlength="24"></label>
+        <label>Nickname<input name="nickname" required maxlength="18"></label>
+        <label>Your name<input name="sender" maxlength="24" placeholder="Optional"></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>In your words</legend>
+      <label>Your letter<textarea name="letter" rows="9" required maxlength="2000"></textarea></label>
+      <label>Sign off<input name="signature" required maxlength="45"></label>
+      <label>Final wish<input name="wish" required maxlength="92"></label>
+      <details>
+        <summary>Change the instrumental</summary>
+        <p>Choose an MP3 or M4A from your device to include in the gift.</p>
+        <input type="file" id="track" accept="audio/mpeg,audio/mp4,.mp3,.m4a">
+      </details>
+    </fieldset>
+    <div class="buttons">
+      <button type="submit" value="preview">Preview</button>
+      <button class="primary" type="submit" value="save">Download gift</button>
+    </div>
+    <div role="status" id="result"></div>
+  </form>
+  <footer>
+    <h2>Give it to her</h2>
+    <p>You can send the downloaded HTML file directly. On a computer it opens in a browser with no internet needed.</p>
+    <p>For a phone on the same Wi-Fi, put the download next to <b>Share.command</b> as <b>gift.html</b>, then double-click <b>Share.command</b> on the Mac. It will show a QR code. Leave the Mac awake and the Terminal window open.</p>
+    <p>Already have a web link to the gift? <a href="QR.html">Make a QR card</a>.</p>
+  </footer>
+</main>
+<dialog>
+  <button type="button" id="close">Back to editing</button>
+  <iframe title="Preview of your gift" allow="autoplay"></iframe>
+</dialog>
+<script type="application/json" id="template">/*TEMPLATE*/</script>
+<script type="application/json" id="defaults">/*SETTINGS*/</script>
+<script>/*STUDIO*/</script>
+</body></html>

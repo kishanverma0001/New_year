@@ -1,0 +1,55 @@
+  <section class="scene" id="lock" aria-label="A New Year's Eve surprise">
+    <div class="phone">
+      <svg class="lock-icon" viewBox="0 0 32 36" fill="none" aria-hidden="true">
+        <path d="M8 15V11a8 8 0 0116 0v4" stroke="currentColor" stroke-width="3.5"/>
+        <rect x="3" y="13" width="26" height="21" rx="6" fill="currentColor"/>
+        <path d="M16 29c-11-7-4-13 0-8 4-5 11 1 0 8" fill="#9d334f"/>
+      </svg>
+      <h1 tabindex="-1" id="time">11:59</h1>
+      <div class="lock-date">Thursday, 31 December</div>
+      <div class="notifications">
+        <div class="notice">
+          <span class="app-icon purple"><svg viewBox="0 0 24 24"><path d="M6 3h12v3c0 3-3 5-6 6 3 1 6 3 6 6v3H6v-3c0-3 3-5 6-6-3-1-6-3-6-6z"/><path d="M5 3h14M5 21h14M9 7h6M9 18h6"/></svg></span>
+          <div><small>Screen Time<time>2m ago</time></small><strong>Weekly report</strong>One chat is doing all the work.</div>
+        </div>
+        <div class="notice">
+          <span class="app-icon amber"><svg viewBox="0 0 24 24"><path d="M4 17h16l-2-3V9a6 6 0 00-12 0v5zM10 20q2 3 4 0M12 3V1"/></svg></span>
+          <div><small>Reminders<time>6m ago</time></small><strong>Last day of 2026</strong>Save a midnight kiss for me.</div>
+        </div>
+        <div class="notice">
+          <span class="app-icon teal"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m3 18 5-5 3 3 5-6 5 6"/></svg></span>
+          <div><small>Photos<time>14m ago</time></small><strong>Your year in pictures</strong>Four favorites. One cute face.</div>
+        </div>
+        <button class="notice" id="notification">
+          <span class="app-icon"><svg viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="15" rx="3"/><path d="M2 7l10 7L22 7"/><use href="#heart" x="7" y="9" width="10" height="10" stroke="none"/></svg></span>
+          <span><small>Love mail<time>now</time></small><strong id="recipient"></strong><span id="notification-line"></span></span>
+          <svg class="notice-arrow"><use href="#arrow"/></svg>
+        </button>
+      </div>
+      <div class="tap-hint">Tap the glowing message</div>
+      <div class="home-line"></div>
+    </div>
+  </section>
+  <section class="scene" id="arrival" hidden>
+    <h2 tabindex="-1" id="tick" aria-live="polite">3</h2>
+  </section>
+  <section class="scene" id="envelope" hidden>
+    <div class="envelope-inner">
+      <div class="eyebrow">A little something for <span class="her"></span></div>
+      <h2 tabindex="-1">Happy New Year <em>2027</em></h2>
+      <button class="envelope" aria-label="Open your envelope">
+        <span class="inner-photo"></span><span class="fold"></span><span class="flap"></span>
+        <span class="wax">27</span>
+      </button>
+      <div class="tap-hint">Tap the seal to open</div>
+    </div>
+  </section>
+  <section class="scene" id="hug" hidden>
+    <div class="welcome">
+      <h2 tabindex="-1">Welcome to <em>2027</em></h2>
+      <p id="hug-name"></p>
+      <!--HUG-->
+      <p>One hug for the year we just had.<br>One more for the one we get together.</p>
+      <button class="primary" data-to="letter">Open my letter <svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>

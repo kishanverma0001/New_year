@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9dfe3">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>For you ♥ Happy New Year</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c23136' d='M16 29 Q-9 9 7 3 Q12 1 16 7 Q24 -2 30 7 Q34 15 16 29'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="heart" viewBox="0 0 64 60"><path d="M31 52C25 45-3 29 5 13C13-2 28 11 31 23C34 8 48-2 56 7C71 23 37 51 31 55Z" fill="currentColor"/></symbol>
+    <symbol id="love" viewBox="0 0 74 70"><path d="M34 60C26 52-6 19 9 10C21 2 32 23 32 30C36 18 56-8 66 7C76 21 45 55 34 63C25 58 10 37 7 31" fill="none" stroke="currentColor" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="twinkle" viewBox="0 0 50 58"><path d="M21 4Q23 24 43 26Q23 28 20 53Q20 32 2 28Q19 25 21 4Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="shine" viewBox="0 0 66 64"><path d="M28 37 5 34M35 24 17 5M45 56 19 60" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4.8Q5 1.7 8 3.1L21 10.4Q23 12 21 13.6L8 21Q5 22.5 5 19.2Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="headphones" viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 0118 0v3M3 15q0-2 4-2v8q-4 0-4-3zm18 0q0-2-4-2v8q4 0 4-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="again" viewBox="0 0 24 24"><path d="M4 11a8 8 0 118 9 8 8 0 01-7-4M3 5v6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+<audio id="audio" src="/*AUDIO*/" preload="metadata" loop></audio>
+<main data-scene="lock">
+  <canvas aria-hidden="true" id="fireworks"></canvas>
+  <header>
+    <button class="round" id="back" aria-label="Go back" hidden><svg><use href="#arrow"/></svg></button>
+    <button class="round" id="sound" aria-label="Turn music on" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9">
+        <path d="M3 9H7L12 5V19L7 15H3Z"/>
+        <path class="off" d="M16 10l5 5m0-5-5 5"/><path class="on" d="M16 9a4.6 4.6 0 010 6m3-9a8.6 8.6 0 010 12"/>
+      </svg>
+    </button>
+  </header>
+  <div id="desk" aria-hidden="true">
+    <div class="print p1"><div></div></div><div class="print p2"><div></div></div>
+    <div class="print p3"><div></div></div><div class="print p4"><div></div></div>
+    <svg class="scribble double" viewBox="0 0 115 82"><use href="#love" width="74" height="70" transform="rotate(-18 30 30) translate(5 10)"/><use href="#heart" x="76" y="9" width="32" height="32" transform="rotate(15 90 24)"/></svg>
+    <svg class="scribble stars" viewBox="0 0 90 84"><use href="#twinkle" width="46" height="54" x="6" y="25"/><use href="#twinkle" width="36" height="40" x="46" y="0"/><use href="#twinkle" width="20" height="24" x="60" y="49"/></svg>
+    <svg class="scribble loop" viewBox="0 0 153 93"><path d="M3 85C74 103 122 19 75 19C29 19 63 110 149 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 8"/></svg>
+    <svg class="scribble endheart"><use href="#love"/></svg>
+  </div>
+  <!--SURPRISE-->
+  <section id="cover" class="scene" hidden aria-label="Your New Year mixtape">
+    <div class="cover-content">
+      <h1 tabindex="-1">Happy New Year,<span class="name"><span id="nickname"></span><svg><use href="#love"/></svg>
+        <svg class="underline" viewBox="0 0 252 21" preserveAspectRatio="none"><path d="M3 13Q83 -1 242 6C180 5 118 6 58 16Q112 10 194 12" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span></h1>
+      <div class="tape-wrap">
+        <svg class="burst left"><use href="#shine"/></svg>
+        <svg class="burst right"><use href="#shine"/></svg>
+        <button id="cassette" aria-label="Play the mixtape" title="Play our photos"><!--CASSETTE--></button>
+      </div>
+      <button class="primary" id="start"><svg aria-hidden="true"><use href="#play"/></svg>Play our photos</button>
+      <span class="hint"><svg aria-hidden="true"><use href="#headphones"/></svg>Best with sound on</span>
+    </div>
+  </section>
+  <section id="memories" class="scene" aria-label="Photo memories" hidden>
+    <div class="player">
+      <div class="eyebrow" id="track"></div>
+      <h2 tabindex="-1">Little moments <em>with you</em></h2>
+      <div id="stack">
+        <svg class="scribble"><use href="#love"/></svg>
+        <div class="print memory"><div id="picture" role="img"></div><span id="caption" aria-live="polite"></span></div>
+      </div>
+      <div id="progress" aria-hidden="true"></div>
+      <div class="transport">
+        <button id="previous" aria-label="Previous photo"><svg><use href="#arrow"/></svg></button>
+        <button id="toggle" class="primary round" aria-label="Pause slideshow"><svg><use href="#pause"/></svg></button>
+        <button id="next" aria-label="Next photo"><svg><use href="#arrow"/></svg></button>
+      </div>
+      <button class="link" id="open">Back to our board <svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+  <section id="letter" class="scene" aria-label="My letter" hidden>
+    <div class="stationery"><div class="print keepsake"><div role="img"></div></div>
+    <div class="paper">
+      <svg class="seal" aria-hidden="true"><use href="#heart"/></svg>
+      <h2 tabindex="-1" id="salute"></h2>
+      <div id="message"></div><button class="link" id="skip">Show full letter</button>
+      <p id="sign"></p>
+      <button data-to="agreement" class="primary" id="wish">Next <svg><use href="#arrow"/></svg></button>
+    </div></div>
+  </section>
+  <!--AFTER-->
+  <section id="midnight" class="scene" aria-label="Happy New Year" hidden>
+    <div class="finale" hidden>
+      <div class="eyebrow">HAPPY NEW YEAR</div>
+      <h2 tabindex="-1">2027</h2>
+      <p id="lastLine"></p>
+      <svg class="bigheart"><use href="#heart"/></svg>
+      <button class="link" id="replay"><svg><use href="#again"/></svg>Start over</button>
+    </div>
+  </section>
+</main>
+<script type="application/json" id="settings">/*CONFIG*/</script>
+<script>/*PLAYER*/</script>
+</body>
+</html>

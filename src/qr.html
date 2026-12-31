@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A QR card for Suhana</title>
+<style>
+/*STYLE*/
+main {max-width:580px;text-align:center}
+canvas {width:100%;height:auto;max-width:350px;margin:15px 0;border-radius:22px;box-shadow:0 12px 34px #7b0a243b}
+#warning {font-size:15px;margin:10px;color:#87213d}
+.buttons {justify-content:center;margin:10px 0}
+@media print {body,main {background:white;padding:0;box-shadow:none} main>*:not(canvas) {display:none}canvas {max-width:100%}}
+</style></head>
+<body>
+<main>
+  <small>NEW YEAR’S EVE &nbsp; ♥ &nbsp; 2027</small>
+  <h1>One little <em>surprise</em></h1>
+  <p id="intro">Paste the link to your finished gift. This makes a card on your device. It doesn’t upload the gift.</p>
+  <form>
+    <label>Gift link<input required type="url" id="url" placeholder="https://…" maxlength="600"></label>
+    <label>Dedication<input required id="name" maxlength="30" value="Suhana"></label>
+    <div class="buttons"><button class="primary">Make QR card</button></div>
+  </form>
+  <div role="alert" id="warning"></div>
+  <canvas width="1200" height="1560" hidden aria-label="New Year QR card"></canvas>
+  <div class="buttons" id="actions" hidden>
+    <button class="primary" id="save">Save QR card</button>
+    <button id="print">Print</button>
+  </div>
+</main>
+<script>/*QR*/</script>
+<script>
+const canvas = document.querySelector("canvas");
+const form = document.querySelector("form");
+const controls = document.getElementById("actions");
+const recipient = document.getElementById("name");
+const link = document.getElementById("url");
+const alertBox = document.getElementById("warning");
+const isLocal = new URLSearchParams(location.hash.slice(1));
+function hide() {canvas.hidden = controls.hidden = true;alertBox.textContent="";}
+async function build() {
+  hide();
+  try {
+    const url = new URL(link.value);
+    if (!["https:","http:"].includes(url.protocol) || ["localhost","127.0.0.1","[::1]"].includes(url.hostname) || url.username || url.password) throw Error();
+    const qr = qrcode(0,"H");
+    qr.addData(url.href);
+    qr.make();
+    await Promise.all([document.fonts.load("104px Satisfy"),document.fonts.load('90px "DM Serif Display"'),document.fonts.load('600 56px "DM Sans"')]);
+    const c=canvas.getContext("2d"), wine="#721831";
+    c.fillStyle=wine;c.fillRect(0,0,1200,1560);
+    c.textAlign="center";
+    c.font="36px Georgia";
+    c.fillStyle="#ffffff14";
+    for(let row=0;row<16;row++)for(let j=0;j<13;j++)c.fillText("♥",j*108+(row%2)*54,64+row*105);
+    c.strokeStyle="#f2b1c3";c.lineWidth=3;c.strokeRect(38,38,1124,1484);
+    c.fillStyle="#ffe2df";c.font='600 35px "DM Sans"';
+    c.fillText("N E W   Y E A R ’ S   E V E     •     2 0 2 7",600,123);
+    c.font="104px Satisfy";c.fillText("For "+recipient.value,600,273,1010);
+    c.fillStyle="white";c.beginPath();c.roundRect(150,335,900,900,42);c.fill();
+    const count=qr.getModuleCount(), side=Math.floor(882/(count+9));
+    const offset=Math.floor((900-count*side)/2);
+    c.fillStyle="#371322";
+    for(let y=0;y<count;y++) for(let x=0;x<count;x++) {
+      if (qr.isDark(y,x)) c.fillRect(150+offset+x*side,335+offset+y*side,side,side);
+    }
+    c.fillStyle="#fff6ee";c.font='78px "DM Serif Display"';c.fillText("Scan for a surprise",600,1363);
+    c.fillStyle="#ffc8d8";c.font='600 37px "DM Sans"';c.fillText("Turn your sound on  ♥",600,1456);
+    canvas.hidden=controls.hidden=false;
+  } catch {
+    alertBox.textContent="Enter a working web link that her phone can reach.";
+  }
+}
+form.onsubmit = event=>{event.preventDefault();build();};
+form.oninput = hide;
+if(isLocal.has("gift")){
+  link.value=isLocal.get("gift");
+  recipient.value=isLocal.get("name")||"Suhana";
+  form.hidden=true;
+  document.getElementById("intro").textContent="Connect both devices to the same Wi-Fi. Keep this Mac awake and the sharing window running while she scans.";
+  build();
+}
+document.getElementById("save").onclick=()=>{
+  const a=document.createElement("a");a.href=canvas.toDataURL();a.download="New-Year-QR.png";a.click();
+};
+document.getElementById("print").onclick=()=>window.print();
+</script>
+</body></html>

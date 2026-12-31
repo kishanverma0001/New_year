@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+.studio/
+/gift.html
+/gift (*).html
+*.zip
+
+# Only these four photos belong in the private gift repository.
+/assets/photos/*
+!/assets/photos/flower.png
+!/assets/photos/hearts.png
+!/assets/photos/sunshine.png
+!/assets/photos/eyes.png

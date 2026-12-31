@@ -1,0 +1,40 @@
+  <section class="scene" id="agreement" hidden>
+    <div class="contract">
+      <div class="eyebrow">Just between us</div>
+      <h2 tabindex="-1">2027 <em>Renewal</em><br>Agreement</h2>
+      <p>Our terms for one more year together</p>
+      <ul>
+        <li>You get first dibs on my fries, even if you ordered your own.</li>
+        <li>We take at least one silly photo for every good one.</li>
+        <li>“Five more minutes” is a perfectly good reason for a longer hug.</li>
+        <li>We make time for dates, even if it’s just chai and a walk.</li>
+      </ul>
+      <label class="promise"><input type="checkbox" id="agree"><span>I, <span class="her"></span>, say yes to another year of us. <span aria-hidden="true">♥</span></span></label>
+      <div class="terms"><span>Starts 1 Jan 2027</span><span>Renews with a kiss</span></div>
+      <button class="primary" id="certificate" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download certificate</button>
+      <div id="saved" role="status"></div>
+      <button class="link" id="continue" data-to="board" disabled>Continue <svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+  <section class="scene" id="board" hidden>
+    <div class="scrapbook">
+      <h2 tabindex="-1">2026, <em>with you</em></h2>
+      <p class="eyebrow">Little things I want to keep</p>
+      <div class="pins">
+        <div>
+          <button class="polaroid" data-index="0"><span></span><b></b></button>
+          <div class="note"><h3>Leaving behind</h3>Blurry selfies<br>Awkward goodbyes<br>My half of the fries</div>
+          <button class="polaroid" data-index="2"><span></span><b></b></button>
+        </div>
+        <div>
+          <div class="note"><h3>Taking with me</h3>Your laugh<br>Our little jokes<br>All the voice notes</div>
+          <button class="polaroid" data-index="1"><span></span><b></b></button>
+          <button class="polaroid small" data-index="3"><span></span><b></b></button>
+        </div>
+      </div>
+      <div id="extras"></div>
+      <div class="board-sign"><span>My favorite part of 2026 was you.</span><br><em>Happy 2027, <span class="petname"></span>!</em></div>
+      <button class="primary" id="finish">One last surprise <svg><use href="#arrow"/></svg></button>
+      <button class="link" data-to="cover">Play our mixtape <svg><use href="#play"/></svg></button>
+    </div>
+  </section>
